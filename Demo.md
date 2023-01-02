@@ -46,6 +46,9 @@ public function file_preview($filename){
         return LaravelFileViewer::show($filename,$filepath,$file_url,$file_data);
       }
 ```
-Demo
-https://user-images.githubusercontent.com/12929023/210215225-000507cf-d8f4-4e5b-b7ad-ad6a2276ac93.mp4
 
+
+
+Demo:
+
+https://user-images.githubusercontent.com/12929023/210215225-000507cf-d8f4-4e5b-b7ad-ad6a2276ac93.mp4
